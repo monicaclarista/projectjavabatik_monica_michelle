@@ -6,6 +6,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    base: '/projectjavabatik_monica_michelle/',
     plugins: [
       react(),
       tailwindcss(),
