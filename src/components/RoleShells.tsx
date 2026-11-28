@@ -657,7 +657,7 @@ export const ExpenditureShell: React.FC<{ children: React.ReactNode }> = ({ chil
                   <span className="text-[13px] font-semibold text-[#091426] leading-tight whitespace-nowrap">
                     Arga Wicaksana, S.Ak
                   </span>
-                  <span className="text-[11px] text-slate-500 leading-none mt-0.5">Finance Lead</span>
+                  <span className="text-[11px] text-slate-500 leading-none mt-0.5">Staff Admin</span>
                 </div>
                 <span className="material-symbols-outlined text-[16px] text-slate-400">expand_more</span>
               </button>
@@ -706,7 +706,7 @@ export const ExpenditureShell: React.FC<{ children: React.ReactNode }> = ({ chil
         </main>
       </div>
 
-      <LogoutModal open={logoutOpen} onClose={() => setLogoutOpen(false)} userName="Arga Wicaksana, S.Ak" roleTitle="Finance Lead" />
+      <LogoutModal open={logoutOpen} onClose={() => setLogoutOpen(false)} userName="Arga Wicaksana, S.Ak" roleTitle="Staff Admin" />
       <HelpModal open={helpOpen} onClose={() => setHelpOpen(false)} />
     </div>
   );
